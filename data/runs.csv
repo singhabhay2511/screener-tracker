@@ -177,3 +177,4 @@ run_date,ran_on,status,row_count,fingerprint,captured_at_ist,detail
 2026-11-27,2026-11-28,skipped_no_new_session,,,"","latest NSE session is still 2026-11-27, already recorded (today is 2026-11-28)"
 2026-11-27,2026-11-29,skipped_no_new_session,,,"","latest NSE session is still 2026-11-27, already recorded (today is 2026-11-29)"
 2026-11-27,2026-11-30,skipped_no_new_session,,,"","latest NSE session is still 2026-11-27, already recorded (today is 2026-11-30)"
+2026-11-27,2026-11-30,skipped_no_new_session,,,"","latest NSE session is still 2026-11-27, already recorded (today is 2026-11-30)"
