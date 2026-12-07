@@ -190,3 +190,4 @@ run_date,ran_on,status,row_count,fingerprint,captured_at_ist,detail
 2026-12-04,2026-12-06,skipped_no_new_session,,,"","latest NSE session is still 2026-12-04, already recorded (today is 2026-12-06)"
 2026-12-04,2026-12-07,skipped_no_new_session,,,"","latest NSE session is still 2026-12-04, already recorded (today is 2026-12-07)"
 2026-12-04,2026-12-07,skipped_no_new_session,,,"","latest NSE session is still 2026-12-04, already recorded (today is 2026-12-07)"
+2026-12-07,2026-12-08,ok,34,c8c8aa8d6d7becca,"2026-12-08 05:29:01","captured on 2026-12-08"
