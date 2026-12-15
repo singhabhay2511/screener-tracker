@@ -205,3 +205,4 @@ run_date,ran_on,status,row_count,fingerprint,captured_at_ist,detail
 2026-12-11,2026-12-14,skipped_no_new_session,,,"","latest NSE session is still 2026-12-11, already recorded (today is 2026-12-14)"
 2026-12-14,2026-12-14,skipped_session_open,,,"","market still open (before 15:40 IST); rerun after the close or use --force"
 2026-12-15,2026-12-15,skipped_session_open,,,"","market still open (before 15:40 IST); rerun after the close or use --force"
+2026-12-15,2026-12-15,ok,29,d88c8e80d2eb2f12,"2026-12-15 17:08:44",""
