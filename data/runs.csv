@@ -208,3 +208,4 @@ run_date,ran_on,status,row_count,fingerprint,captured_at_ist,detail
 2026-12-15,2026-12-15,ok,29,d88c8e80d2eb2f12,"2026-12-15 17:08:44",""
 2026-12-16,2026-12-16,skipped_session_open,,,"","market still open (before 15:40 IST); rerun after the close or use --force"
 2026-12-16,2026-12-16,skipped_session_open,,,"","market still open (before 15:40 IST); rerun after the close or use --force"
+2026-12-16,2026-12-17,ok,18,fc4a82f9a038793b,"2026-12-17 01:30:15","captured on 2026-12-17"
