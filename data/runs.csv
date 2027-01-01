@@ -241,3 +241,4 @@ run_date,ran_on,status,row_count,fingerprint,captured_at_ist,detail
 2026-12-31,2026-12-31,ok,19,4acf26826c014b38,"2026-12-31 23:33:15",""
 2026-12-31,2027-01-01,skipped_no_new_session,,,"","latest NSE session is still 2026-12-31, already recorded (today is 2027-01-01)"
 2027-01-01,2027-01-01,ok,20,3644e7717e60b811,"2027-01-01 23:57:04",""
+2027-01-01,2027-01-02,skipped_no_new_session,,,"","latest NSE session is still 2027-01-01, already recorded (today is 2027-01-02)"
